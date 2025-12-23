@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Shradha Sanjay — Design & Operations Manager (Interior Industry). Operations leadership, SOPs, workflow optimization, automation, and interior design domain expertise." />
+  <title>Shradha Sanjay — Design & Operations Manager</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#f2f0ed;
+      --card:#ffffff;
+      --text:#2e2e2e;
+      --body:#4a4a4a;
+      --muted:#6f6f6f;
+      --accent:#d96857;
+      --border: rgba(0,0,0,0.06);
+      --shadow: 0 12px 30px rgba(0,0,0,0.06);
+      --radius: 16px;
+      --max: 1080px;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    a{ color: inherit; text-decoration:none; }
+    img{ max-width:100%; display:block; }
+
+    .container{
+      width:100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    /* NAV */
+    .nav{
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(242,240,237,0.85);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 14px 24px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 12px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .brand-dot{
+      width:10px;height:10px;border-radius:999px;background:var(--accent);
+      box-shadow: 0 0 0 6px rgba(217,104,87,0.14);
+    }
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .nav-links a{
+      font-size: 14px;
+      color: var(--muted);
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+    .nav-links a:hover{
+      color: var(--text);
+      border-color: var(--border);
+      background: rgba(255,255,255,0.6);
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.7);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 14px;
+      box-shadow: 0 10px 22px rgba(0,0,0,0.04);
+      cursor:pointer;
+      white-space: nowrap;
+    }
+    .btn:hover{ filter: brightness(0.99); }
+    .btn.primary{
+      border-color: rgba(217,104,87,0.35);
+      background: rgba(217,104,87,0.10);
+      color: var(--text);
+    }
+
+    /* SECTION */
+    section{ padding: 26px 0; }
+    section { scroll-margin-top: 84px; }
+
+    .section-head{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .h2{
+      font-family: Lora, serif;
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -0.2px;
+    }
+    .note{
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* HERO (NEW LAYOUT) */
+    .hero-wrap{
+      background: rgba(255,255,255,0.55);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      padding: 22px;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 260px 1fr;
+      gap: 22px;
+      align-items:center;
+    }
+
+    .hero-photo{
+      width: 100%;
+      max-width: 260px;
+      aspect-ratio: 3 / 4;
+      border-radius: 18px;
+      overflow:hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 22px rgba(0,0,0,0.05);
+      background: #fff;
+    }
+    .hero-photo img{
+      width:100%;
+      height:100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-right{
+      display:flex;
+      flex-direction:column;
+      gap: 10px;
+      text-align:left;
+    }
+
+    .hero-name{
+      font-family: Lora, serif;
+      font-size: 40px;
+      line-height: 1.12;
+      margin: 0;
+      letter-spacing: -0.6px;
+    }
+    .hero-title{
+      font-size: 15px;
+      color: var(--muted);
+      margin: 0;
+      font-weight: 600;
+    }
+    .hero-value{
+      margin: 0;
+      color: var(--body);
+      font-size: 16px;
+      max-width: 70ch;
+    }
+
+    .hero-actions{
+      display:flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .hero-meta{
+      display:flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .meta-pill{
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.6);
+    }
+
+    /* GRID / CARDS */
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 14px;
+    }
+    .card{
+      grid-column: span 6;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+    .card h3{
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .card p{
+      margin: 0;
+      color: var(--body);
+      font-size: 14px;
+    }
+    .bullets{
+      margin: 10px 0 0;
+      padding-left: 18px;
+      color: var(--body);
+      font-size: 14px;
+    }
+    .bullets li{ margin: 6px 0; }
+
+    .tagrow{
+      display:flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .tag{
+      font-size: 12px;
+      color: var(--muted);
+      padding: 7px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(242,240,237,0.6);
+    }
+
+    /* EXPERIENCE */
+    .timeline{
+      display:flex;
+      flex-direction:column;
+      gap: 12px;
+    }
+    .role{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+    .role-head{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .role-title{
+      font-weight: 800;
+      margin: 0;
+      font-size: 15px;
+    }
+    .role-sub{
+      margin: 3px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .role-dates{
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* DESIGN GALLERY */
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 12px;
+    }
+    .thumb{
+      grid-column: span 4;
+      border-radius: 14px;
+      overflow:hidden;
+      border: 1px solid var(--border);
+      background: #fff;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+    }
+    .thumb img{
+      width:100%;
+      height:220px;
+      object-fit: cover;
+    }
+    .thumb figcaption{
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--body);
+    }
+    .thumb figcaption span{
+      display:block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 2px;
+    }
+
+    /* MODAL */
+    .modal-backdrop{
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      padding: 18px;
+      z-index: 100;
+    }
+    .modal{
+      width: min(980px, 96vw);
+      height: min(86vh, 860px);
+      background: #fff;
+      border-radius: 16px;
+      overflow:hidden;
+      border: 1px solid rgba(0,0,0,0.10);
+      box-shadow: 0 20px 70px rgba(0,0,0,0.20);
+      display:flex;
+      flex-direction:column;
+    }
+    .modal-top{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+      background: rgba(242,240,237,0.7);
+    }
+    .modal-top strong{ font-size: 14px; }
+    .modal-actions{
+      display:flex;
+      gap: 10px;
+      align-items:center;
+    }
+    .modal iframe{
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* FOOTER */
+    footer{
+      padding: 28px 0 36px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      margin-top: 18px;
+    }
+    .footer-inner{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 860px){
+      .hero-grid{
+        grid-template-columns: 1fr;
+        align-items:start;
+      }
+      .hero-photo{
+        max-width: 320px;
+      }
+      .hero-name{ font-size: 34px; }
+      .card{ grid-column: span 12; }
+      .thumb{ grid-column: span 6; }
+      .nav-links{ display:none; }
+    }
+    @media (max-width: 520px){
+      .thumb{ grid-column: span 12; }
+      .hero-name{ font-size: 30px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>Shradha Sanjay</span>
+      </div>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#experience">Experience</a>
+        <a href="#impact">Impact</a>
+        <a href="#design">Design Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div style="display:flex; gap:10px; align-items:center;">
+        <a class="btn" href="https://www.linkedin.com/in/shradhasanjay" target="_blank" rel="noreferrer">LinkedIn</a>
+        <button class="btn primary" id="open-resume">Resume (PDF)</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-wrap">
+        <div class="hero-grid">
+
+          <!-- LEFT: Portrait photo -->
+          <div class="hero-photo">
+            <img src="Shradha.png" alt="Shradha Sanjay portrait" />
+          </div>
+
+          <!-- RIGHT: Name + details -->
+          <div class="hero-right">
+            <h1 class="hero-name">Shradha Sanjay</h1>
+            <p class="hero-title">Design & Operations Manager | Project Manager | Design Operations Lead</p>
+            <p class="hero-value">
+              Bridging creative design and operational clarity to deliver interior projects at scale —
+              through SOPs, workflow optimization, team leadership, and automation.
+            </p>
+
+            <div class="hero-actions">
+              <button class="btn primary" id="open-resume-2">View Resume</button>
+              <a class="btn" href="#contact">Contact</a>
+              <a class="btn" href="Shradha_Resume.pdf" download>Download PDF</a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="meta-pill">Bangalore, Karnataka</div>
+              <div class="meta-pill">7+ years experience</div>
+              <div class="meta-pill">Interior + 3D Visualization Ops</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-head">
+        <h2 class="h2">Professional Summary</h2>
+        <p class="note">Calm execution, structured systems, measurable delivery.</p>
+      </div>
+      <div class="card" style="grid-column: span 12;">
+        <p>
+          Dynamic Operations & Project Management professional with 7+ years of experience leading high-performing
+          design and visualization teams across India. Proven track record of optimizing workflows, automating reporting,
+          and ensuring consistent on-time project delivery. Adept at combining creative management with process discipline
+          to drive scalable outcomes.
+        </p>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section id="capabilities">
+      <div class="section-head">
+        <h2 class="h2">Core Capabilities</h2>
+        <p class="note">Four pillars that define my work.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Design Coordination & Review</h3>
+          <p>Structured review cycles, feedback handling, quality checks, and consistent output standards.</p>
+          <div class="tagrow">
+            <span class="tag">QC</span><span class="tag">Feedback loops</span><span class="tag">Design delivery</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Operations & Workflow Excellence</h3>
+          <p>SOPs, status systems, deadline discipline, and scalable workflows that reduce escalations.</p>
+          <div class="tagrow">
+            <span class="tag">SOPs</span><span class="tag">Tracking</span><span class="tag">Delivery</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Team Leadership & Mentorship</h3>
+          <p>Building strong teams, mentoring high potential talent, and enabling leadership growth.</p>
+          <div class="tagrow">
+            <span class="tag">Mentoring</span><span class="tag">Resource planning</span><span class="tag">Team culture</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Automation & Tracking Systems</h3>
+          <p>Google Sheets/Forms/Drive systems to automate reporting, audits, and daily tracking.</p>
+          <div class="tagrow">
+            <span class="tag">Google Workspace</span><span class="tag">Automation</span><span class="tag">Dashboards</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="section-head">
+        <h2 class="h2">Experience Snapshot</h2>
+        <p class="note">ATS-friendly, scannable timeline.</p>
+      </div>
+
+      <div class="timeline">
+
+        <div class="role">
+          <div class="role-head">
+            <div>
+              <p class="role-title">De’Artisa LLP — Design & Operations Manager</p>
+              <p class="role-sub">Bangalore</p>
+            </div>
+            <div class="role-dates">Feb 2023 – Present</div>
+          </div>
+          <ul class="bullets">
+            <li>Lead end-to-end 3D visualization delivery for 100+ projects, managing distributed teams.</li>
+            <li>Designed SOPs cutting feedback turnaround time by ~35%, improving client satisfaction.</li>
+            <li>Automated tracking and QA audits via Google Sheets & Forms, reducing manual effort by ~40%.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <div>
+              <p class="role-title">Livspace — Lead Design Associate</p>
+              <p class="role-sub">Bangalore</p>
+            </div>
+            <div class="role-dates">Jun 2020 – Jan 2023</div>
+          </div>
+          <ul class="bullets">
+            <li>Managed pan-India 3D visualizer teams ensuring brand consistency and quality standards.</li>
+            <li>Built performance dashboards and mentorship programs enabling 5+ designers to become leads.</li>
+            <li>Independently handled national visualization operations for 7 months with zero escalations.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <div>
+              <p class="role-title">Livspace — Design Associate</p>
+              <p class="role-sub">Bangalore</p>
+            </div>
+            <div class="role-dates">Mar 2018 – May 2020</div>
+          </div>
+          <ul class="bullets">
+            <li>Delivered 3D designs for residential & commercial projects (20+ concurrent).</li>
+            <li>Balanced creative design with execution, improving sign-offs through structured documentation.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- IMPACT -->
+    <section id="impact">
+      <div class="section-head">
+        <h2 class="h2">Selected Projects & Impact</h2>
+        <p class="note">Context → Action → Result</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Setting a New Standard for Performance</h3>
+          <p><strong>Context:</strong> Company-wide efficiency + quality competition.</p>
+          <p><strong>Action:</strong> Led 33 in-house designers + 12 freelancers with rigorous tracking + QC.</p>
+          <p><strong>Result:</strong> Highest on-time delivery with quality standards; >90% on-time, 0 escalations.</p>
+        </div>
+
+        <div class="card">
+          <h3>Building a Leadership Pipeline</h3>
+          <p><strong>Context:</strong> Needed stronger team-level leadership to scale.</p>
+          <p><strong>Action:</strong> Mentored high-potential designers + improved hiring/training processes.</p>
+          <p><strong>Result:</strong> Promotions into Team Lead roles across multiple offices; sustainable structure.</p>
+        </div>
+
+        <div class="card">
+          <h3>Workflow Overhaul + Automation</h3>
+          <p><strong>Context:</strong> Manual tracking + unclear ownership slowed delivery.</p>
+          <p><strong>Action:</strong> Built SOPs, status clarity, and automated tracking in Google Workspace.</p>
+          <p><strong>Result:</strong> ~35% faster feedback cycles and ~40% reduction in manual tracking work.</p>
+        </div>
+
+        <div class="card">
+          <h3>Operational Stability During Leadership Gap</h3>
+          <p><strong>Context:</strong> 7-month leadership transition risked escalations.</p>
+          <p><strong>Action:</strong> Took full ownership of daily ops and cross-team coordination.</p>
+          <p><strong>Result:</strong> Project continuity maintained; zero escalations, predictable delivery.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGN WORK -->
+    <section id="design">
+      <div class="section-head">
+        <h2 class="h2">Selected Design Work</h2>
+        <p class="note">Folder-wise projects • click arrows to view more images</p>
+      </div>
+
+      <div class="card" style="grid-column: span 12; margin-bottom: 14px;">
+        <p style="margin:0;color:var(--body);">
+          Design work is included to demonstrate interior-domain expertise. My primary focus is operations excellence,
+          structured delivery, and quality standards for creative teams.
+        </p>
+      </div>
+
+      <div id="projectsWrap" class="projects-wrap"></div>
+    </section>
+    .projects-wrap{
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .project-block{
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px;
+    }
+
+    .project-head{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .project-title{
+      margin:0;
+      font-weight: 800;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .project-sub{
+      margin:0;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .carousel{
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+
+    .carousel img{
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      display:block;
+    }
+
+    @media (max-width: 860px){
+      .carousel img{ height: 320px; }
+    }
+
+    @media (max-width: 520px){
+      .carousel img{ height: 240px; }
+    }
+
+    .car-btn{
+      position:absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.88);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.10);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      cursor:pointer;
+      user-select:none;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .car-btn:hover{ filter: brightness(0.98); }
+
+    .car-prev{ left: 12px; }
+    .car-next{ right: 12px; }
+
+    .car-counter{
+      position:absolute;
+      bottom: 12px;
+      right: 12px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.88);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="section-head">
+        <h2 class="h2">Skills</h2>
+        <p class="note">Grouped for fast scanning.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Operations & Leadership</h3>
+          <div class="tagrow">
+            <span class="tag">Project Delivery</span>
+            <span class="tag">Workflow Optimization</span>
+            <span class="tag">SOP Creation</span>
+            <span class="tag">Quality Control</span>
+            <span class="tag">Resource Planning</span>
+            <span class="tag">Cross-functional Collaboration</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Design & Industry Knowledge</h3>
+          <div class="tagrow">
+            <span class="tag">3D Visualization Workflows</span>
+            <span class="tag">Interior & Event Processes</span>
+            <span class="tag">Basic CAD Principles</span>
+            <span class="tag">Client Expectation Management</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Tools & Platforms</h3>
+          <div class="tagrow">
+            <span class="tag">Google Workspace</span>
+            <span class="tag">Sheets / Forms / Drive</span>
+            <span class="tag">MS Office</span>
+            <span class="tag">SketchUp</span>
+            <span class="tag">V-Ray</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Achievements</h3>
+          <div class="tagrow">
+            <span class="tag">Best Team Lead (x2) — Livspace</span>
+            <span class="tag">Best Innovative Product — JD Institute</span>
+            <span class="tag">&gt;90% on-time delivery</span>
+            <span class="tag">0 escalations (7 months)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW I WORK -->
+    <section id="process">
+      <div class="section-head">
+        <h2 class="h2">How I Work</h2>
+        <p class="note">Simple, repeatable, measurable.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>1) Understand</h3>
+          <p>Map the current workflow, bottlenecks, and success metrics.</p>
+        </div>
+        <div class="card">
+          <h3>2) Structure</h3>
+          <p>Define stages, ownership, SOPs, and quality standards.</p>
+        </div>
+        <div class="card">
+          <h3>3) Automate</h3>
+          <p>Build tracking, reporting, and audits using Google Workspace.</p>
+        </div>
+        <div class="card">
+          <h3>4) Execute</h3>
+          <p>Drive timelines, coordination, and clear communication.</p>
+        </div>
+        <div class="card" style="grid-column: span 12;">
+          <h3>5) Improve</h3>
+          <p>Iterate with feedback + metrics — speed, quality, and clarity.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-head">
+        <h2 class="h2">Contact</h2>
+        <p class="note">Open to new opportunities and collaborations.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Let’s connect</h3>
+          <p style="margin-bottom:12px;">
+            If you're hiring for operations / delivery / creative ops roles in the interior industry,
+            I’d love to connect.
+          </p>
+          <div class="tagrow">
+            <span class="tag">Email: shradhasanjay52@gmail.com</span>
+            <span class="tag">Phone: +91 82899 64110</span>
+            <span class="tag">Location: Bangalore</span>
+          </div>
+
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:14px;">
+            <a class="btn primary" href="mailto:shradhasanjay52@gmail.com">Email</a>
+            <a class="btn" href="https://www.linkedin.com/in/shradhasanjay" target="_blank" rel="noreferrer">LinkedIn</a>
+            <button class="btn" id="open-resume-3">View Resume</button>
+            <a class="btn" href="Shradha_Resume.pdf" download>Download PDF</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Languages</h3>
+          <div class="tagrow">
+            <span class="tag">English (Fluent)</span>
+            <span class="tag">Malayalam (Native)</span>
+            <span class="tag">Hindi (Conversational)</span>
+            <span class="tag">Kannada (Conversational)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-inner">
+        <div>© <span id="year"></span> Shradha Sanjay</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="#hero">Top</a>
+          <a href="#experience">Experience</a>
+          <a href="#design">Design Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- RESUME MODAL -->
+  <div class="modal-backdrop" id="resumeModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-label="Resume PDF">
+      <div class="modal-top">
+        <strong>Resume — Shradha Sanjay</strong>
+        <div class="modal-actions">
+          <a class="btn" href="Shradha_Resume.pdf" download>Download</a>
+          <button class="btn primary" id="closeResume">Close</button>
+        </div>
+      </div>
+      <iframe src="Shradha_Resume.pdf" title="Shradha Sanjay Resume PDF"></iframe>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+  // ====== DESIGN PROJECTS (Folder-wise Carousel) ======
+  // Update image file names exactly as they are in your folders.
+  // Example path: "Design Work/Bahuleyan/image1.jpg"
+
+  const designProjects = [
+    {
+      folder: "Bahuleyan",
+      title: "Bahuleyan’s Project",
+      images: [
+        // ✅ Replace these with real filenames inside Design Work/Bahuleyan/
+        "Design Work/Bahuleyan/image1.jpg",
+        "Design Work/Bahuleyan/image2.jpg",
+      ],
+    },
+    {
+      folder: "Dileep",
+      title: "Dileep’s Project",
+      images: [
+        "Design Work/Dileep/image1.jpg",
+        "Design Work/Dileep/image2.jpg",
+      ],
+    },
+    {
+      folder: "Gautham",
+      title: "Gautham’s Project",
+      images: [
+        "Design Work/Gautham/living view 1.jpg",
+        "Design Work/Gautham/dining 2.jpg",
+      ],
+    },
+    {
+      folder: "Sudhi",
+      title: "Sudhi’s Project",
+      images: [
+        "Design Work/Sudhi/KITCHEN VIEW2 OPT2.jpg",
+        "Design Work/Sudhi/LIVING VIEW 01.png",
+      ],
+    },
+    {
+      folder: "Vasudev",
+      title: "Vasudev’s Project",
+      images: [
+        "Design Work/Vasudev/EXT 01.png",
+        "Design Work/Vasudev/EXT 02.png",
+      ],
+    },
+    {
+      folder: "Vignesh",
+      title: "Vignesh’s Project",
+      images: [
+        "Design Work/Vignesh/image1.jpg",
+        "Design Work/Vignesh/image2.jpg",
+      ],
+    },
+  ];
+
+  function renderProjectCarousels() {
+    const wrap = document.getElementById("projectsWrap");
+    if (!wrap) return;
+
+    wrap.innerHTML = "";
+
+    designProjects.forEach((project, projectIndex) => {
+      // Guard: only render if images exist
+      const imgs = (project.images || []).filter(Boolean);
+      if (imgs.length === 0) return;
+
+      const block = document.createElement("div");
+      block.className = "project-block";
+
+      block.innerHTML = `
+        <div class="project-head">
+          <div>
+            <p class="project-title">${project.title}</p>
+            <p class="project-sub">${imgs.length} view(s)</p>
+          </div>
+        </div>
+
+        <div class="carousel" data-project-index="${projectIndex}" data-active="0">
+          <button class="car-btn car-prev" aria-label="Previous image">‹</button>
+          <button class="car-btn car-next" aria-label="Next image">›</button>
+          <img src="${imgs[0]}" alt="${project.title} - view 1" loading="lazy" />
+          <div class="car-counter">1 / ${imgs.length}</div>
+        </div>
+      `;
+
+      wrap.appendChild(block);
+    });
+
+    // Attach button handlers
+    wrap.querySelectorAll(".carousel").forEach(carousel => {
+      const projectIndex = Number(carousel.getAttribute("data-project-index"));
+      const imgs = designProjects[projectIndex].images;
+      const imgEl = carousel.querySelector("img");
+      const counter = carousel.querySelector(".car-counter");
+
+      const setIndex = (newIndex) => {
+        const total = imgs.length;
+        const idx = (newIndex + total) % total;
+        carousel.setAttribute("data-active", String(idx));
+        imgEl.src = imgs[idx];
+        imgEl.alt = `${designProjects[projectIndex].title} - view ${idx + 1}`;
+        counter.textContent = `${idx + 1} / ${total}`;
+      };
+
+      carousel.querySelector(".car-prev").addEventListener("click", () => {
+        const current = Number(carousel.getAttribute("data-active"));
+        setIndex(current - 1);
+      });
+
+      carousel.querySelector(".car-next").addEventListener("click", () => {
+        const current = Number(carousel.getAttribute("data-active"));
+        setIndex(current + 1);
+      });
+
+      // Optional: click image to open full image in new tab
+      imgEl.addEventListener("click", () => {
+        window.open(imgEl.src, "_blank");
+      });
+    });
+  }
+
+  // Call after page loads
+  renderProjectCarousels();
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener("click", (e) => {
+        const href = a.getAttribute("href");
+        if (!href || href === "#") return;
+        const target = document.querySelector(href);
+        if (!target) return;
+        e.preventDefault();
+        target.scrollIntoView({ behavior: "smooth" });
+      });
+    });
+
+    // Resume modal
+    const modal = document.getElementById("resumeModal");
+    const openBtns = ["open-resume", "open-resume-2", "open-resume-3"]
+      .map(id => document.getElementById(id))
+      .filter(Boolean);
+
+    const openModal = () => { modal.style.display = "flex"; document.body.style.overflow = "hidden"; };
+    const closeModal = () => { modal.style.display = "none"; document.body.style.overflow = "auto"; };
+
+    openBtns.forEach(btn => btn.addEventListener("click", (e) => { e.preventDefault(); openModal(); }));
+    document.getElementById("closeResume").addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+
+    // Gallery click -> open image in new tab
+    document.querySelectorAll(".thumb").forEach(t => {
+      t.addEventListener("click", () => {
+        const full = t.getAttribute("data-full");
+        if (!full) return;
+        window.open(full, "_blank");
+      });
+    });
+  </script>
+</body>
+</html>
